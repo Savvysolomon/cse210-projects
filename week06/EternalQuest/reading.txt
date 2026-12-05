@@ -1,0 +1,3 @@
+0
+SimpleGoal:Practice to code everyday.|Practicing to code everyday will help me master programming. |5|False
+EternalGoal:Reading programming textbook everyday. |Reading a programming textbook everyday will help me hone my programming skills. |5
