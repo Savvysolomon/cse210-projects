@@ -1,3 +1,16 @@
+/*
+
+Program:            Exercise Tracking
+
+Description:        This program tracks different types of physical 
+                    activities (Running, Cycling, Swimming) and displays 
+                    summaries for each activity.
+
+Author:             Solomon Umoh
+
+*/
+
+
 using System; 
 using System.Collections.Generic;
 
